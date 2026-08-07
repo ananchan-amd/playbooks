@@ -1,0 +1,28 @@
+{
+  "id": "extensor-lemonade-integration",
+  "title": "Making EXTENSOR Available in Lemonade and LM Studio",
+  "description": "Connect a running EXTENSOR endpoint to Lemonade Server and LM Studio so it appears as a selectable model in both applications.",
+  "time": 20,
+  "supported_platforms": {
+    "halo_box": [
+      "windows",
+      "linux"
+    ],
+    "halo": [
+      "windows",
+      "linux"
+    ]
+  },
+  "difficulty": "intermediate",
+  "isNew": true,
+  "isFeatured": false,
+  "developed": true,
+  "published": true,
+  "tags": [
+    "extensor",
+    "lemonade",
+    "lmstudio",
+    "openai-compatible",
+    "integration"
+  ]
+}
